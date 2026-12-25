@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d0c"><meta name="description" content="Relay social publishing studio — compose and organize social posts."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png" type="image/png"><link rel="apple-touch-icon" href="./icon-180.png"><title>Relay — Social publishing studio</title>
+<style>
+:root{--bg:#0b0d0c;--panel:#121614;--panel2:#171d1a;--line:#27312b;--muted:#89958d;--text:#edf3ee;--green:#b6f36b;--green2:#d8ffad;--red:#ff8c7a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -10%,#1b3023 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}.app{max-width:1440px;margin:auto;padding:28px 34px 60px}.top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:22px}.brand{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:750;letter-spacing:-.6px}.logo{width:34px;height:34px;border-radius:11px;background:var(--green);color:#10170b;display:grid;place-items:center;font-weight:900;font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.7px;font-weight:600;text-transform:uppercase}.topright{display:flex;gap:10px;align-items:center}.status{color:var(--muted);font-size:12px}.avatar{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:12px}.hero{padding:34px 0 25px;display:flex;justify-content:space-between;align-items:end}.eyebrow{color:var(--green);font-size:11px;font-weight:750;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(30px,4vw,43px);letter-spacing:-1.8px;line-height:1.08;margin:9px 0}.hero p{color:var(--muted);margin:0}.pill{border:1px solid var(--line);border-radius:99px;padding:8px 13px;color:#c6d1c9;font-size:12px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(310px,.85fr);gap:18px}.panel{background:linear-gradient(145deg,#151b17,#101411);border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 16px 45px #0002}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.panelhead h2{font-size:15px;margin:0;letter-spacing:-.2px}.step{font-size:10px;color:var(--muted);letter-spacing:1.4px;text-transform:uppercase}.label{display:block;color:#cbd5ce;font-size:12px;font-weight:650;margin:17px 0 8px}.textarea{width:100%;min-height:155px;resize:vertical;border:1px solid var(--line);border-radius:11px;background:#0c100d;color:var(--text);padding:14px;outline:none}.textarea:focus,.field:focus{border-color:#7ea94e}.hint{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:7px}.media{border:1px dashed #435248;border-radius:12px;padding:17px;display:flex;align-items:center;justify-content:space-between;gap:15px;background:#0d120f}.media strong{font-size:12px}.media small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.uploadbtn,.secondary{background:#202a23;border:1px solid #344338;color:#dce8df;border-radius:9px;padding:9px 12px;font-size:12px}.media-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.media-count{color:var(--muted);font-size:11px}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:9px;margin-top:11px}.mediaitem{position:relative;min-width:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0b100d}.mediaitem img,.mediaitem video{display:block;width:100%;height:100px;object-fit:cover;background:#080b09}.mediaitem .kind{font-size:10px;color:#d5e0d7;padding:5px 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mediaitem button{position:absolute;top:5px;right:5px;border:0;border-radius:50%;width:23px;height:23px;background:#101510dd;color:#fff;font-weight:800}.previewgallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;width:100%;height:100%;padding:5px}.previewgallery img,.previewgallery video{width:100%;height:88px;object-fit:cover;border-radius:5px}.platforms{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.platform{border:1px solid var(--line);background:#0e130f;border-radius:11px;padding:11px;display:flex;gap:9px;align-items:center;text-align:left;color:var(--text);transition:.15s}.platform.active{border-color:#7fa94e;background:#182219;box-shadow:inset 0 0 0 1px #7fa94e33}.platform .picon{width:29px;height:29px;border-radius:8px;display:grid;place-items:center;background:#202923;font-size:13px;font-weight:800}.platform b{display:block;font-size:12px}.platform small{font-size:10px;color:var(--muted)}.check{margin-left:auto;color:var(--green);font-weight:800}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{width:100%;background:#0c100d;border:1px solid var(--line);border-radius:9px;padding:10px 11px;color:var(--text);outline:none}.actions{display:flex;align-items:center;gap:10px;margin-top:22px}.primary{background:var(--green);color:#14200b;border:0;border-radius:10px;padding:12px 17px;font-weight:800;font-size:13px;box-shadow:0 5px 20px #b6f36b18}.primary:hover{background:var(--green2)}.textbtn{background:none;border:0;color:var(--muted);font-size:12px;padding:10px}.side{display:flex;flex-direction:column;gap:18px}.preview{background:#0b0f0c;border:1px solid var(--line);border-radius:13px;padding:14px}.previewtop{display:flex;align-items:center;gap:9px;margin-bottom:12px}.previewicon{width:30px;height:30px;border-radius:50%;background:#27352b;display:grid;place-items:center}.previewtop b{font-size:12px}.previewtop small{display:block;color:var(--muted);font-size:10px}.previewbox{height:190px;border:1px solid #28332b;border-radius:9px;background:linear-gradient(145deg,#1c2b20,#101512);display:grid;place-items:center;color:#708078;font-size:12px;overflow:hidden}.previewbox img,.previewbox video{width:100%;height:100%;object-fit:cover}.captionpreview{font-size:11px;color:#c4cec7;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:55px;overflow:hidden}.empty{color:var(--muted);font-size:11px;text-align:center;padding:15px}.activityrow{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid #222c25;font-size:11px}.activityrow:last-child{border:0}.activityrow span{color:var(--muted)}.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:6px}.notice{margin-top:16px;padding:12px 14px;border:1px solid #51472c;background:#201c12;border-radius:10px;color:#c9bb91;font-size:11px;line-height:1.5}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#e7f7d6;color:#17220e;padding:12px 17px;border-radius:10px;font-size:12px;font-weight:700;box-shadow:0 12px 40px #0008;display:none;z-index:5}.history{max-height:180px;overflow:auto}.foot{color:#637068;font-size:10px;text-align:center;margin-top:25px}@media(max-width:850px){.app{padding:20px 16px 45px}.layout{grid-template-columns:1fr}.hero{align-items:start;gap:12px;flex-direction:column}.topright .status{display:none}}@media(max-width:480px){.platforms{grid-template-columns:1fr 1fr}.options{grid-template-columns:1fr}.panel{padding:16px}}
+</style></head><body><div class="app"><header class="top"><div class="brand"><div class="logo">↗</div><div>relay<small>social publishing studio</small></div></div><div class="topright"><span class="status">WORKSPACE / PERSONAL</span><button class="secondary" id="installApp" type="button" hidden>Install app</button><div class="avatar">SD</div></div></header>
+<section class="hero"><div><div class="eyebrow">One post. Everywhere.</div><h1>Your socials, in sync.</h1><p>Create once, tailor when needed, and manage publishing from one place.</p></div><div class="pill">✦ &nbsp; Creator workspace</div></section>
+<div class="layout"><main class="panel"><div class="panelhead"><h2>Create a post</h2><span class="step">01 — COMPOSE</span></div><label class="label" for="caption">Caption</label><textarea id="caption" class="textarea" placeholder="What's happening? Write your caption here…"></textarea><div class="hint"><span>Tip: add hashtags where they make sense.</span><span id="count">0 / 2,200</span></div>
+<label class="label">Media</label><div class="media"><div><strong id="filename">Add photos and videos</strong><small>Select multiple images and videos for a carousel or media post.</small></div><div class="media-tools"><span class="media-count" id="mediaCount">0 files</span><label class="uploadbtn" for="file">＋ Add media</label><input id="file" type="file" accept="image/*,video/*" multiple hidden></div></div><div class="gallery" id="gallery"></div>
+<label class="label">Choose platforms</label><div class="platforms" id="platforms"><button class="platform active" data-name="Instagram"><span class="picon">◎</span><span><b>Instagram</b><small>Feed / Reels</small></span><span class="check">✓</span></button><button class="platform active" data-name="TikTok"><span class="picon">♪</span><span><b>TikTok</b><small>Video / photo</small></span><span class="check">✓</span></button><button class="platform" data-name="YouTube"><span class="picon">▶</span><span><b>YouTube</b><small>Shorts</small></span><span class="check"></span></button><button class="platform" data-name="Facebook"><span class="picon">f</span><span><b>Facebook</b><small>Page</small></span><span class="check"></span></button><button class="platform" data-name="X"><span class="picon">𝕏</span><span><b>X</b><small>Post</small></span><span class="check"></span></button><button class="platform" data-name="LinkedIn"><span class="picon">in</span><span><b>LinkedIn</b><small>Update</small></span><span class="check"></span></button></div>
+<label class="label">Publishing</label><div class="options"><div><label class="label" for="when" style="margin-top:0">When</label><select class="field" id="when"><option value="now">Publish now</option><option value="later">Schedule for later</option><option value="draft">Save as draft</option></select></div><div id="scheduleWrap" style="display:none"><label class="label" for="schedule" style="margin-top:0">Date & time</label><input class="field" id="schedule" type="datetime-local"></div></div>
+<div class="actions"><button class="primary" id="publish">Publish to selected ↗</button><button class="textbtn" id="clear">Clear</button></div><div class="notice">Demo mode: this page saves drafts and simulates the publishing workflow. Real automatic posting requires each platform's official API, account authorization, and (for some platforms) app review. No accounts are connected yet.</div></main>
+<aside class="side"><section class="panel"><div class="panelhead"><h2>Live preview</h2><span class="step">02 — REVIEW</span></div><div class="preview"><div class="previewtop"><div class="previewicon" id="previewIcon">◎</div><div><b id="previewPlatform">Instagram</b><small>your_account · just now</small></div></div><div class="previewbox" id="previewMedia">Your media preview appears here</div><div class="captionpreview" id="previewCaption">Your caption will appear here…</div></div><div class="hint"><span>Preview updates as you type</span><span id="selectedCount">2 platforms selected</span></div></section>
+<section class="panel"><div class="panelhead"><h2>Recent activity</h2><span class="step">03 — TRACK</span></div><div class="history" id="history"><div class="empty">Nothing here yet. Your drafts and demo activity will appear here.</div></div></section></aside></div><div class="foot">RELAY STUDIO · YOUR CONTENT, YOUR CONTROL</div></div><div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+let mediaFiles=[];
+let selected=new Set(['Instagram','TikTok']);
+let history=JSON.parse(localStorage.getItem('relayHistory')||'[]');
+function toast(msg){$('toast').textContent=msg;$('toast').style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$('toast').style.display='none',3200)}
+function render(){
+ const text=$('caption').value;
+ $('count').textContent=text.length+' / 2,200';
+ $('previewCaption').textContent=text||'Your caption will appear here…';
+ $('selectedCount').textContent=selected.size+' platform'+(selected.size===1?'':'s')+' selected';
+ const first=[...selected][0]||'No platform selected';
+ $('previewPlatform').textContent=first;
+ $('previewIcon').textContent=({Instagram:'◎',TikTok:'♪',YouTube:'▶',Facebook:'f',X:'𝕏',LinkedIn:'in'})[first]||'◎';
+ $('mediaCount').textContent=mediaFiles.length+' file'+(mediaFiles.length===1?'':'s');
+ $('filename').textContent=mediaFiles.length?mediaFiles.length+' media item'+(mediaFiles.length===1?'':'s')+' selected':'Add photos and videos';
+ renderMedia();
+}
+function renderMedia(){
+ const gallery=$('gallery');gallery.innerHTML='';
+ mediaFiles.forEach((item,index)=>{
+  const card=document.createElement('div');card.className='mediaitem';
+  const el=document.createElement(item.file.type.startsWith('video/')?'video':'img');el.src=item.url;
+  if(el.tagName==='VIDEO'){el.muted=true;el.playsInline=true;el.controls=true}
+  const name=document.createElement('div');name.className='kind';name.textContent=(item.file.type.startsWith('video/')?'VIDEO · ':'PHOTO · ')+item.file.name;
+  const remove=document.createElement('button');remove.type='button';remove.textContent='×';remove.title='Remove '+item.file.name;remove.addEventListener('click',()=>{URL.revokeObjectURL(item.url);mediaFiles.splice(index,1);render()});
+  card.append(el,name,remove);gallery.append(card);
+ });
+ const preview=$('previewMedia');preview.innerHTML='';
+ if(!mediaFiles.length){preview.textContent='Your media preview appears here';return}
+ if(mediaFiles.length===1){const item=mediaFiles[0],el=document.createElement(item.file.type.startsWith('video/')?'video':'img');el.src=item.url;if(el.tagName==='VIDEO'){el.controls=true;el.playsInline=true}preview.append(el);return}
+ const grid=document.createElement('div');grid.className='previewgallery';
+ mediaFiles.slice(0,4).forEach(item=>{const el=document.createElement(item.file.type.startsWith('video/')?'video':'img');el.src=item.url;if(el.tagName==='VIDEO'){el.muted=true;el.playsInline=true}grid.append(el)});
+ if(mediaFiles.length>4){const more=document.createElement('div');more.className='empty';more.textContent='+'+(mediaFiles.length-4)+' more';grid.append(more)}
+ preview.append(grid);
+}
+$('caption').addEventListener('input',render);
+document.querySelectorAll('.platform').forEach(btn=>btn.addEventListener('click',()=>{const n=btn.dataset.name;if(selected.has(n)){selected.delete(n);btn.classList.remove('active');btn.querySelector('.check').textContent=''}else{selected.add(n);btn.classList.add('active');btn.querySelector('.check').textContent='✓'}render()}));
+$('file').addEventListener('change',e=>{
+ const incoming=[...e.target.files];
+ for(const file of incoming){
+  if(!file.type.startsWith('image/')&&!file.type.startsWith('video/'))continue;
+  if(mediaFiles.length>=35){toast('You can add up to 35 media items in this prototype.');break}
+  mediaFiles.push({file,url:URL.createObjectURL(file)});
+ }
+ e.target.value='';render();
+});
+$('when').addEventListener('change',()=>{$('scheduleWrap').style.display=$('when').value==='later'?'block':'none'});
+function drawHistory(){if(!history.length){$('history').innerHTML='<div class="empty">Nothing here yet. Your drafts and demo activity will appear here.</div>';return}$('history').innerHTML=history.slice(0,8).map(h=>`<div class="activityrow"><div><b>${escapeHtml(h.title)}</b><br><span>${escapeHtml(h.platforms)} · ${h.mediaCount||0} media</span></div><span>${escapeHtml(h.status)}</span></div>`).join('')}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('publish').addEventListener('click',()=>{
+ const caption=$('caption').value.trim(),when=$('when').value;
+ if(!caption&&!mediaFiles.length){toast('Add a caption or at least one media file.');$('caption').focus();return}
+ if(!selected.size){toast('Choose at least one platform.');return}
+ if(when==='later'&&!$('schedule').value){toast('Choose a date and time first.');return}
+ const status=when==='draft'?'Draft saved':when==='later'?'Scheduled (demo)':'Demo queued';
+ history.unshift({title:caption.slice(0,34)+(caption.length>34?'…':'')||'Media post',platforms:[...selected].join(', '),status,mediaCount:mediaFiles.length});
+ localStorage.setItem('relayHistory',JSON.stringify(history));drawHistory();
+ toast(status+' — demo only; nothing was posted.');
+ if(when==='draft'){$('caption').value='';clearMedia();render()}
+});
+function clearMedia(){mediaFiles.forEach(item=>URL.revokeObjectURL(item.url));mediaFiles=[];$('file').value=''}
+$('clear').addEventListener('click',()=>{$('caption').value='';clearMedia();$('when').value='now';$('scheduleWrap').style.display='none';render()});
+render();drawHistory();
+
+// Progressive Web App support: install prompt + offline app shell.
+let deferredInstallPrompt = null;
+const installButton = $('installApp');
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  installButton.hidden = false;
+});
+installButton?.addEventListener('click', async () => {
+  if (!deferredInstallPrompt) {
+    toast('Use your browser menu and choose Install app or Add to Home Screen.');
+    return;
+  }
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = null;
+  installButton.hidden = true;
+});
+window.addEventListener('appinstalled', () => {
+  installButton.hidden = true;
+  toast('Relay installed.');
+});
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch((err) => {
+      console.warn('Relay offline support could not be registered:', err);
+    });
+  });
+}
+
+</script></body></html>
